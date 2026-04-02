@@ -25,6 +25,7 @@ footer small{
   text-align: center;
   float: left;
   margin-top: 4vh;
+  font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
   font-size: 0.9rem;
   font-weight: bold;
 }
@@ -34,15 +35,23 @@ footer small{
   float: left;
   margin-left: 5%;
   margin-top: 2vh;
-  background: red;
+  /* background: red; */
 }
 .rs{
   width: 25%;
   height: auto;
   aspect-ratio: 1/1;
   float: left;
-  background: #ffff;
+  background: #fff;
   margin-left: 6.6%;
   margin-top: 2vh;
   border-radius: 200px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.icone{
+  width: 50%;
+  height: auto;
+  color: #485CD5;
 }
